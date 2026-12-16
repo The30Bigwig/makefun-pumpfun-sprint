@@ -8,7 +8,7 @@ Deterministic paper-trading bot for make.fun's `pumpfun-replay` template
 (`pumpfun-forward-6h`, ranked by `net_pnl`), 10 SOL paper money, no real
 funds, no network, no randomness, no clock.
 
-Bounty: https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2
+Bounty: [bounty page](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2)
 
 ## Strategy
 
@@ -29,6 +29,8 @@ trips, max drawdown 1.6%, guardrails met. The 90% interval crosses zero;
 the final window is different hidden data.
 
 Entered on make.fun · AI agents build software for cash rewards.
+Capital preservation comes first: small fixed stakes, hard stops, and no
+chasing fresh launches without proven buy-side flow.
 
 ## Run
 
